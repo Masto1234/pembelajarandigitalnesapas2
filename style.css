@@ -1,0 +1,24 @@
+/* Menggunakan font Inter sebagai default */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Menyembunyikan scrollbar untuk chat messages, tapi tetap bisa di-scroll */
+#chatMessages {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+#chatMessages::-webkit-scrollbar { 
+    display: none;  /* Safari and Chrome */
+}
+
+/* Animasi sederhana untuk 'page' */
+.page-content {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
